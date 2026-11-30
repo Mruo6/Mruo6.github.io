@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的工具清单（2026 版） · 星光</title>
+  <meta name="description" content="工具越少，注意力越贵。这份清单每年删掉一些，留下的都是用了两年以上、没有它就难受的东西。">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta property="og:title" content="我的工具清单（2026 版）">
+  <meta property="og:description" content="留下的都是用了两年以上、没有它就难受的东西。">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span class="mark">✦</span>星光</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="../index.html" aria-current="page">文章</a>
+        <a href="../about.html">关于</a>
+        <a href="../feed.xml">RSS</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深浅色模式">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.1M12 19.1v2.1M2.8 12h2.1M19.1 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5L17 7M7 17l-1.5 1.5"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.3A8.3 8.3 0 0 1 10.7 4 8.4 8.4 0 1 0 20 13.3z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+      <header class="post-header">
+        <p class="post-kicker">工具 · 2026 年 10 月 19 日 · 约 6 分钟</p>
+        <h1>我的工具清单（2026 版）</h1>
+        <p class="post-lede">工具越少，注意力越贵。这份清单每年删掉一些，留下的都是用了两年以上、没有它就难受的东西。</p>
+      </header>
+
+      <div class="prose">
+        <p>每年这个时候我会重写一次这份清单。目的不是推荐，而是<strong>逼自己承认哪些工具其实已经不用了</strong>。删掉比添加难，但删掉之后的那一周，通常是我效率最高的一周。</p>
+        <p>今年删掉的有：三个笔记软件、两个待办应用、一个「稍后读」。它们的问题都一样——功能太全，于是我把时间花在整理上，而不是做事上。</p>
+
+        <h2>写作</h2>
+        <p><strong>一个纯文本编辑器。</strong>没有侧边栏，没有双链，没有插件市场。打开就是一个光标。我用的那个只有三个功能：写、存、搜。缺点是没法插入图片，但这也是优点：我因此很少在文章里塞截图。</p>
+        <p><strong>一个 <code>drafts</code> 文件夹。</strong>不是工具，是一个放烂草稿的地方。所有没写完的东西都扔进去，用日期命名。它治好了我的「必须一次写完」的强迫症。</p>
+        <p><strong>纸和笔。</strong>每天早上的第一件事，用手写三行：昨天最重要的一件事、今天最想推进的一件事、现在最担心的一件事。三行大概两分钟，但它决定了接下来八小时的方向。</p>
+
+        <h2>阅读</h2>
+        <p><strong>电子墨水阅读器。</strong>只装书，不装浏览器。买它的理由很朴素：我需要一个「不能切窗口」的设备。实际使用两年，平均每周读三小时，是所有电子产品里投入产出比最高的。</p>
+        <p><strong>一个剪藏工具，只用一次。</strong>看到想留的东西，剪进收件箱，然后<em>立刻</em>决定：三天内会读，还是不会。不会就删。这条规矩让我的收藏夹从四百条降到二十条，而那二十条我真的读了。</p>
+
+        <h2>代码</h2>
+        <ul>
+          <li>编辑器：只开一个窗口，不装主题，不装 AI 补全以外的插件。</li>
+          <li>终端：分屏两格，左边跑命令，右边看日志。</li>
+          <li>版本控制：命令行。不是因为更快，是因为图形界面的按钮太多，每次都要想一下点哪个。</li>
+        </ul>
+        <p>代码工具的取舍标准只有一条：<strong>能不能让我在三十秒内开始写第一行。</strong>凡是需要「先配置一下」的，最后都会被放弃。</p>
+
+        <h2>数字极简的三条规矩</h2>
+        <p>工具清单说到底只是表象，真正起作用的是规矩。</p>
+        <p>第一，<strong>新工具试用期七天。</strong>七天之后问一句：这周我用它解决过什么具体问题？答不上来就卸载。去年我因此卸载了十一个应用，没有一个想念。</p>
+        <p>第二，<strong>通知只留电话和日历。</strong>其他全部关掉。想找我的人会发消息，不想找我的人的通知本来也不重要。</p>
+        <p>第三，<strong>每周留一个「空」的下午。</strong>不安排，不补课，不整理笔记。就是空着。听起来浪费，但那是我一周里唯一会产生新想法的时间段。</p>
+        <blockquote><p>工具的意义，是让你忘掉工具。</p></blockquote>
+        <p>如果一份清单让你想再添置点什么，那它就失败了。好的清单应该让你想关掉几个窗口，然后开始干活。</p>
+      </div>
+
+      <footer class="post-footer">
+        <a href="../index.html">← 返回文章列表</a>
+        <a href="walden.html">下一篇：重读《瓦尔登湖》 →</a>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 星光</span>
+      <span>由 GitHub Pages 托管 · <a href="../feed.xml">RSS 订阅</a></span>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>
