@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>星光 · 把想法写下来</title>
+  <meta name="description" content="星光是一个安静的个人博客，记录写作、阅读与日常里的想法。">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta property="og:title" content="星光">
+  <meta property="og:description" content="把想法写下来，让它们发光。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="星光" href="feed.xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="mark">✦</span>星光</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html" aria-current="page">文章</a>
+        <a href="about.html">关于</a>
+        <a href="feed.xml">RSS</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深浅色模式">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.1M12 19.1v2.1M2.8 12h2.1M19.1 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5L17 7M7 17l-1.5 1.5"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.3A8.3 8.3 0 0 1 10.7 4 8.4 8.4 0 1 0 20 13.3z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>星光</h1>
+      <p>把想法写下来，让它们发光。这里收着一些关于<em>写东西</em>、<em>读书</em>和<em>过日子</em>的碎片，慢慢更新，不急。</p>
+    </section>
+
+    <div class="section-head">
+      <h2>全部文章</h2>
+      <span class="count">4 篇</span>
+    </div>
+
+    <ul class="post-list">
+      <li class="post-item">
+        <time datetime="2026-11-30">2026 年 11 月 30 日</time>
+        <h3><a href="posts/rebuild-my-blog.html">用最笨的办法，把博客重新搭起来</a></h3>
+        <p class="excerpt">没有构建工具，没有依赖，没有框架。只有几个 HTML 文件，和一张能安静写字的桌子。这次我想把「写」这件事，和「搭」这件事彻底分开。</p>
+        <ul class="tags"><li>建站</li><li>静态站点</li></ul>
+      </li>
+
+      <li class="post-item">
+        <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+        <h3><a href="posts/writing-slowly.html">写作是一件慢下来的事</a></h3>
+        <p class="excerpt">我们习惯了把想法立刻发出去，然后立刻收到回音。但有些东西需要隔几天再看，才知道它到底是不是自己想说的。</p>
+        <ul class="tags"><li>写作</li><li>随笔</li></ul>
+      </li>
+
+      <li class="post-item">
+        <time datetime="2026-10-19">2026 年 10 月 19 日</time>
+        <h3><a href="posts/tools-2026.html">我的工具清单（2026 版）</a></h3>
+        <p class="excerpt">工具越少，注意力越贵。这份清单每年删掉一些，留下的都是用了两年以上、没有它就难受的东西。</p>
+        <ul class="tags"><li>工具</li><li>效率</li></ul>
+      </li>
+
+      <li class="post-item">
+        <time datetime="2026-09-27">2026 年 9 月 27 日</time>
+        <h3><a href="posts/walden.html">重读《瓦尔登湖》</a></h3>
+        <p class="excerpt">二十岁读它是想要逃开，三十岁读它是想要看清。同一个湖，不同的岸。</p>
+        <ul class="tags"><li>读书</li><li>笔记</li></ul>
+      </li>
+    </ul>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 星光</span>
+      <span>由 GitHub Pages 托管 · <a href="feed.xml">RSS 订阅</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
