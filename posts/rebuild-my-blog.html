@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>用最笨的办法，把博客重新搭起来 · 星光</title>
+  <meta name="description" content="没有构建工具，没有依赖，没有框架。只有几个 HTML 文件，和一张能安静写字的桌子。">
+  <meta name="theme-color" content="#fbfaf7">
+  <meta property="og:title" content="用最笨的办法，把博客重新搭起来">
+  <meta property="og:description" content="把「写」这件事和「搭」这件事彻底分开。">
+  <meta property="og:type" content="article">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html"><span class="mark">✦</span>星光</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="../index.html" aria-current="page">文章</a>
+        <a href="../about.html">关于</a>
+        <a href="../feed.xml">RSS</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深浅色模式">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.1M12 19.1v2.1M2.8 12h2.1M19.1 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5L17 7M7 17l-1.5 1.5"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.3A8.3 8.3 0 0 1 10.7 4 8.4 8.4 0 1 0 20 13.3z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+      <header class="post-header">
+        <p class="post-kicker">建站 · 2026 年 11 月 30 日 · 约 7 分钟</p>
+        <h1>用最笨的办法，把博客重新搭起来</h1>
+        <p class="post-lede">没有构建工具，没有依赖，没有框架。只有几个 HTML 文件，和一张能安静写字的桌子。这次我想把「写」这件事，和「搭」这件事彻底分开。</p>
+      </header>
+
+      <div class="prose">
+        <p>我的博客断断续续开过四次。第一次用 WordPress，插件装了三十多个，后来被一个过期插件拖垮；第二次用某个静态站点生成器，主题配置文件比正文还长；第三次干脆租了台服务器，结果大部分时间在修证书和清日志。</p>
+        <p>这三次有个共同点：<strong>我把「搭博客」当成了「写博客」。</strong>每次想写点什么，先想到的是「这个主题的颜色是不是该调一下」。等主题调顺了，想说的话也凉了。</p>
+
+        <h2>所以这次只做一件事</h2>
+        <p>我给自己定了一条规矩：这个站不需要我维护，只需要我写字。落实下来就是三个决定。</p>
+        <p><strong>第一，不要构建步骤。</strong>没有 Markdown 转 HTML，没有打包，没有监听文件变化的后台进程。浏览器打开什么，服务器上就存着什么。改一个错别字，就改那个字符，保存，完成。</p>
+        <p><strong>第二，不要依赖。</strong>不引入 jQuery，不引入字体 CDN，不引入统计脚本。断网的时候它照样能看，十年后大概也还能看。</p>
+        <p><strong>第三，不要选择。</strong>导航只有三项：文章、关于、订阅。排版只有一种。我没办法再花一个下午纠结「卡片式还是列表式」，因为根本没有卡片式。</p>
+
+        <h2>它长什么样</h2>
+        <p>整个站就是几个文件，加起来比一张照片还小：</p>
+        <pre><code>.
+├── index.html          首页，文章列表
+├── about.html          关于
+├── 404.html            找不到页面
+├── feed.xml            RSS 订阅
+├── favicon.svg         那个小星星
+├── assets/
+│   ├── style.css       全部样式，一份
+│   └── main.js         主题切换 + 阅读进度条
+└── posts/
+    ├── rebuild-my-blog.html
+    ├── writing-slowly.html
+    └── ...</code></pre>
+        <p>样式表大概五百行，其中一半是深色模式的颜色变量。脚本四十行：一个按钮把 <code>data-theme</code> 从 <code>light</code> 翻到 <code>dark</code>，顺手记进 <code>localStorage</code>；页面顶部那条细细的进度线，跟着滚动条走。</p>
+        <p>没有这些也能读。它们只是让读的时候舒服一点。</p>
+
+        <h2>怎么发布</h2>
+        <p>推送到 GitHub，仓库设置里打开 Pages，选 <code>main</code> 分支的根目录。之后每次 <code>git push</code>，一分钟内网址上就是新的。没有服务器，没有证书，没有账单。</p>
+        <p>如果懒到连命令行都不想开，网页上直接传文件也行——静态站点最好的地方就在这儿：<em>服务器做什么，完全取决于你放了什么进去。</em></p>
+
+        <h2>写比搭难</h2>
+        <p>工具的问题解决之后，剩下的是真问题：今天到底要说什么。</p>
+        <p>我现在的做法是，先把想到的一句话丢进一个叫 <code>drafts</code> 的文件夹，不管语法不管结构。周末挑一条，问自己三个问题：这句话成立吗？我为什么现在才想到？有没有反例？三个都答得上来，才动笔写正文。</p>
+        <p>大部分草稿会死在这一步。这大概是对的——如果一句话连自己都说服不了，发出去也只是给别人添噪音。</p>
+        <blockquote><p>把工具做到足够简单，你才会被迫面对真正难的部分。</p></blockquote>
+        <p>所以这个站以后大概不会有什么新功能。它只会多几篇文章，或者少几篇。这就是我想要的。</p>
+      </div>
+
+      <footer class="post-footer">
+        <a href="../index.html">← 返回文章列表</a>
+        <a href="writing-slowly.html">下一篇：写作是一件慢下来的事 →</a>
+      </footer>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 星光</span>
+      <span>由 GitHub Pages 托管 · <a href="../feed.xml">RSS 订阅</a></span>
+    </div>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>
