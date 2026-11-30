@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>找不到这一页 · 星光</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#fbfaf7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (!t) t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"><span class="mark">✦</span>星光</a>
+      <nav class="nav" aria-label="主导航">
+        <a href="index.html">文章</a>
+        <a href="about.html">关于</a>
+        <a href="feed.xml">RSS</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深浅色模式">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.8v2.1M12 19.1v2.1M2.8 12h2.1M19.1 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5L17 7M7 17l-1.5 1.5"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13.3A8.3 8.3 0 0 1 10.7 4 8.4 8.4 0 1 0 20 13.3z"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="center-stage">
+      <p class="code">404</p>
+      <p>这一页大概掉进了夜色里，找不回来了。</p>
+      <a class="btn" href="index.html">← 回到首页</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 星光</span>
+      <span>由 GitHub Pages 托管 · <a href="feed.xml">RSS 订阅</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
