@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>星光</title>
+    <link>https://Mruo6.github.io/</link>
+    <description>把想法写下来，让它们发光。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0800</lastBuildDate>
+    <atom:link href="https://Mruo6.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>用最笨的办法，把博客重新搭起来</title>
+      <link>https://Mruo6.github.io/posts/rebuild-my-blog.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/posts/rebuild-my-blog.html</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0800</pubDate>
+      <description>没有构建工具，没有依赖，没有框架。只有几个 HTML 文件，和一张能安静写字的桌子。这次我想把「写」这件事，和「搭」这件事彻底分开。</description>
+    </item>
+
+    <item>
+      <title>写作是一件慢下来的事</title>
+      <link>https://Mruo6.github.io/posts/writing-slowly.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/posts/writing-slowly.html</guid>
+      <pubDate>Sun, 08 Nov 2026 09:00:00 +0800</pubDate>
+      <description>我们习惯了把想法立刻发出去，然后立刻收到回音。但有些东西需要隔几天再看，才知道它到底是不是自己想说的。</description>
+    </item>
+
+    <item>
+      <title>我的工具清单（2026 版）</title>
+      <link>https://Mruo6.github.io/posts/tools-2026.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/posts/tools-2026.html</guid>
+      <pubDate>Mon, 19 Oct 2026 09:00:00 +0800</pubDate>
+      <description>工具越少，注意力越贵。这份清单每年删掉一些，留下的都是用了两年以上、没有它就难受的东西。</description>
+    </item>
+
+    <item>
+      <title>重读《瓦尔登湖》</title>
+      <link>https://Mruo6.github.io/posts/walden.html</link>
+      <guid isPermaLink="true">https://Mruo6.github.io/posts/walden.html</guid>
+      <pubDate>Sun, 27 Sep 2026 09:00:00 +0800</pubDate>
+      <description>二十岁读它是想要逃开，三十岁读它是想要看清。同一个湖，不同的岸。</description>
+    </item>
+  </channel>
+</rss>
